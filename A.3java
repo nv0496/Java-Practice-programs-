@@ -1,0 +1,32 @@
+import java.util.Scanner;
+class arb{
+public static void main(String[] args){
+ int name,namey;
+ String[][] ar1=new new String[3][3];
+ for(int i=0;i<3;i++){
+  for(int j=0;j<3;j++){
+   System.out.println("Enter the Name:");
+   ar1[i][0]=input.nextString();
+   System.out.println("Enter the age:");
+   ar1[i][1]=input.nextString();
+   System.out.println("Enter the height:");
+   ar1[i][2]=input.nextString();}}
+ int temp,tempy;
+ temp=Integer.valueof(ar1[0][1]);
+ tempy=Integer.valueof(ar1[0][2]);
+ for(int i=0;i<3;i++){
+   if(Integer.valueof(ar1[i][1])<temp){
+    temp=ar1[i][1];
+	name=ar1[i][0];}
+   else{
+	 continue;}}
+ for(int i=0;i<3;i++){
+  if(Integer.valueof(ar1[i][2])>tempy){
+   tempy=ar1[i][2];
+   namey=ar1[i][0];}
+  else{
+   continue;}}
+ System.out.println("The tallest friend is "+namey+" ");
+ System.out.println("The youngest friend is +name+" ");
+  
+ 
